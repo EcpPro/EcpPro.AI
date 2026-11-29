@@ -42,7 +42,7 @@ Then: `ecppro_workflows view=available type=subscription` (pick the template if 
 `ecppro_workflows_change action=launch type=subscription` with the subscriptionId and newQuantity (plus
 `licenseChangeDate` for a decrease inside the commitment). It is two-step, and needs a second, explicit yes for
 **that** launch: in a confirmation form the person sees the preview and confirms there; with a code, show the
-server's preview and get the yes before confirming.
+server's preview and get an explicit yes before confirming.
 
 ## 4. Follow through
 
