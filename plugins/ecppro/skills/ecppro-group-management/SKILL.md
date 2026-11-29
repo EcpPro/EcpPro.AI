@@ -1,6 +1,6 @@
 ---
 name: ecppro-group-management
-description: Manage Microsoft 365, security and distribution groups through EcpPro - find a group, check members and owners, add or remove people, create, rename or delete a group, and control whether a distribution list accepts outside mail, each change previewed and confirmed. Use when someone asks to add a user to a group or team, remove someone from a distribution list, create a group, see who is in a group, or let external senders email a list, for a customer managed in EcpPro.
+description: Manage Microsoft 365, security and distribution groups through EcpPro - find a group, check members and owners, add or remove people, create, rename or delete a group, and control whether a distribution list accepts outside mail, each change confirmed first. Use when someone asks to add a user to a group or team, remove someone from a distribution list, create a group, see who is in a group, or let external senders email a list, for a customer managed in EcpPro.
 ---
 
 # Group management with EcpPro
@@ -37,9 +37,11 @@ Afterwards, re-read `ecppro_groups view=members` (or the action items for schedu
 
 ## Two-step etiquette
 
-Every high-impact action first returns a **preview and a one-time code** without changing anything. Show the
-preview, get an explicit yes for **that** change, then repeat the identical call with the `confirmationCode`.
-Never confirm on your own initiative, never batch approvals, and never reuse a code.
+Every high-impact action is two-step: nothing changes until the person confirms that one action. Depending on
+the client, EcpPro either asks the person directly in a **confirmation form** (accept or submit goes ahead;
+decline or cancel changes nothing) or returns a **preview and a one-time code**: show the preview, get an
+explicit yes for **that** change, then repeat the identical call with the `confirmationCode`. Either way, never
+confirm on your own initiative, never batch approvals, and never reuse a code.
 
 ## Always
 

@@ -1,6 +1,8 @@
 ---
 name: ecppro-msp-billing-check
-description: Run an MSP's monthly billing check in EcpPro - subscriptions the MSP pays for but doesn't invoice, billed versus actual for a charge month, distributor versus EcpPro quantity mismatches, purchases that are pending or never ran, and licence quantity changes with their cost. Use when someone at the MSP asks for a billing reconciliation, unbilled services, revenue leakage, why an invoice doesn't match the distributor, or a month-end billing check in EcpPro. Internal: never send its figures to an end customer.
+description: "Run an MSP's monthly billing check in EcpPro - subscriptions the MSP pays for but doesn't invoice, billed versus actual for a charge month, distributor versus EcpPro quantity mismatches, purchases that are pending or never ran, and licence quantity changes with their cost. Use when someone at the MSP asks for a billing reconciliation, unbilled services, revenue leakage, why an invoice doesn't match the distributor, or a month-end billing check in EcpPro. Internal: never send its figures to an end customer."
+metadata:
+  audience: msp
 ---
 
 # MSP billing check with EcpPro

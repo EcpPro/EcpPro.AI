@@ -1,6 +1,6 @@
 ---
 name: ecppro-baseline-compliance
-description: Check and manage a tenant's EcpPro security baseline - which tenants are non-compliant, which settings drifted, accepted risks, Conditional Access readiness and EcpPro's permissions to scan - then re-scan, accept or revoke a risk with each change previewed and confirmed. Use when someone asks about policy or baseline compliance, configuration drift, a failing setting, accepting a risk, moving Conditional Access from report-only to enforced, or why a scan fails, for a customer managed in EcpPro.
+description: Check and manage a tenant's EcpPro security baseline - which tenants are non-compliant, which settings drifted, accepted risks, Conditional Access readiness and EcpPro's permissions to scan - then re-scan, accept or revoke a risk with each change confirmed first. Use when someone asks about policy or baseline compliance, configuration drift, a failing setting, accepting a risk, moving Conditional Access from report-only to enforced, or why a scan fails, for a customer managed in EcpPro.
 ---
 
 # Baseline compliance and drift with EcpPro
@@ -47,9 +47,11 @@ EcpPro can fix it automatically or it needs a manual change.
 
 ## Two-step etiquette
 
-Every high-impact action first returns a **preview and a one-time code** without changing anything. Show the
-preview, get an explicit yes for **that** change, then repeat the identical call with the `confirmationCode`.
-Never confirm on your own initiative, never batch approvals, and never reuse a code.
+Every high-impact action is two-step: nothing changes until the person confirms that one action. Depending on
+the client, EcpPro either asks the person directly in a **confirmation form** (accept or submit goes ahead;
+decline or cancel changes nothing) or returns a **preview and a one-time code**: show the preview, get an
+explicit yes for **that** change, then repeat the identical call with the `confirmationCode`. Either way, never
+confirm on your own initiative, never batch approvals, and never reuse a code.
 
 ## Always
 

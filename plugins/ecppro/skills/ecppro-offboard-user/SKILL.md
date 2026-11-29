@@ -1,6 +1,6 @@
 ---
 name: ecppro-offboard-user
-description: Offboard a leaver in EcpPro - block sign-in, end sessions, convert or delegate the mailbox, and run the tenant's offboarding workflow, each step previewed and confirmed. Use when someone asks to offboard, remove, disable or deprovision a departing user in a customer tenant managed in EcpPro.
+description: Offboard a leaver in EcpPro - block sign-in, end sessions, convert or delegate the mailbox, and run the tenant's offboarding workflow, each step confirmed first. Use when someone asks to offboard, remove, disable or deprovision a departing user in a customer tenant managed in EcpPro.
 ---
 
 # Offboard a leaver with EcpPro
@@ -37,7 +37,10 @@ Ask, in one message, what should happen (suggest the usual defaults):
 Prefer the tenant's workflow when there is one:
 - `ecppro_workflows view=available type=offboarding` with the tenant and the leaver's user GUID ->
   `ecppro_workflows_change action=launch type=offboarding` with the same tenant, user and template;
-  `scheduledFor` for a future date.
+  `scheduledFor` for a future date. Launch is two-step: show the requester the template and its steps
+  (`ecppro_workflows view=template` lists them; a confirmation form shows the person the preview itself, which
+  you don't see), and confirm (in the form, or with the code) only after their yes - if the steps aren't what was
+  agreed, don't launch.
 
 Otherwise, the individual steps (each is two-step - see below):
 - Sign-in blocked **now**: `ecppro_users_change action=disable`, then `action=revoke_sessions`. These act
@@ -45,6 +48,10 @@ Otherwise, the individual steps (each is two-step - see below):
   the catalogue action (`ecppro_workflows view=action_types`, then `ecppro_workflows_change
   action=create_action_item` with `scheduledFor`). If neither fits, tell the requester the block can't be
   scheduled from here.
+- Sessions at the scheduled time: blocking sign-in doesn't end sessions already open. When you schedule the block,
+  schedule a session revoke for the same time too (the workflow's own step, or a catalogue action that revokes
+  sessions); if the catalogue has none, tell the requester the sessions must be revoked on the leaving date
+  (`ecppro_users_change action=revoke_sessions`).
 - `ecppro_mailbox_change action=set_mailbox_type mailboxType=shared`
 - `ecppro_mailbox_change action=add_delegate` (use the `ecppro-mailbox-access` skill for the details)
 - `ecppro_mailbox_change action=set_email_forward`
@@ -57,9 +64,11 @@ Otherwise, the individual steps (each is two-step - see below):
 
 ## 4. Two-step etiquette
 
-Every high-impact action first returns a **preview and a one-time code** without changing anything. Show the
-preview, get an explicit yes for **that** step, then repeat the identical call with the `confirmationCode`.
-Never confirm on your own initiative, never batch approvals, and never reuse a code.
+Every high-impact action is two-step: nothing changes until the person confirms that one action. Depending on
+the client, EcpPro either asks the person directly in a **confirmation form** (accept or submit goes ahead;
+decline or cancel changes nothing) or returns a **preview and a one-time code**: show the preview, get an
+explicit yes for **that** step, then repeat the identical call with the `confirmationCode`. Either way, never
+confirm on your own initiative, never batch approvals, and never reuse a code.
 
 ## 5. Report
 

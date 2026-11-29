@@ -1,6 +1,6 @@
 ---
 name: ecppro-mailbox-access
-description: Grant, change or remove access to a mailbox or calendar in EcpPro - mailbox delegates (Full Access, Send As, Send on Behalf), calendar permissions, and email forwarding - with the current state checked first and every change previewed. Use when someone asks for access to another person's or a shared mailbox, calendar sharing, or mail forwarding in a tenant managed in EcpPro.
+description: Grant, change or remove access to a mailbox or calendar in EcpPro - mailbox delegates (Full Access, Send As, Send on Behalf), calendar permissions, and email forwarding - checking the current state first and confirming every change. Use when someone asks for access to another person's or a shared mailbox, calendar sharing, or mail forwarding in a tenant managed in EcpPro.
 ---
 
 # Mailbox and calendar access with EcpPro
@@ -45,8 +45,9 @@ replacing is intended.
 ## 3. Preview, then confirm on the user's say-so
 
 Every action above except `cancel_email_forward` is two-step (marked ⚠ in `ecppro_mailbox_change`): the first
-call (no `confirmationCode`) changes nothing and returns a preview plus a one-time code. Show the preview; only after an explicit yes, repeat the identical call
-with the code. A refusal (for example a self-grant, an unknown calendar role, a user outside your scope) comes
+call (no `confirmationCode`) changes nothing. Depending on the client, EcpPro then asks the person in a confirmation
+form (accept or submit goes ahead; decline or cancel changes nothing), or returns a preview plus a one-time code:
+show the preview, and only after an explicit yes repeat the identical call with the code. A refusal (for example a self-grant, an unknown calendar role, a user outside your scope) comes
 back with its reason - tell the user.
 
 `cancel_email_forward` is one step - no preview and no code: describe what it does, get the requester's explicit

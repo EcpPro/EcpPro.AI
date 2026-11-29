@@ -17,7 +17,9 @@ Uses the EcpPro MCP server's tools. Before first using a view or action, call
 
 - Shared: `ecppro_mailbox_change action=create_shared_mailbox` (display name, alias, address). It is created with
   sign-in blocked, as a shared mailbox should be, and needs no licence unless it grows past 50 GB, needs an archive,
-  or needs litigation hold. `ecppro_mailbox view=statistics` with `live=true` shows the size, `archiveStatus` and
+  or needs litigation hold. Some advanced features can need a licence for the mailbox too, such as Microsoft Defender
+  for Office 365, Microsoft Purview eDiscovery (Premium) and some retention features - it depends on the feature,
+  so check Microsoft's licensing guidance for the one the customer wants. `ecppro_mailbox view=statistics` with `live=true` shows the size, `archiveStatus` and
   `litigationHoldEnabled`; `ecppro_mailbox view=litigation_hold_capable` says whether it is licensed for a hold.
 - Room or equipment: `ecppro_mailbox_change action=create_room` (with room or equipment as the type).
 - Turning a leaver's mailbox into a shared one is part of offboarding - use the `ecppro-offboard-user` skill.
@@ -37,9 +39,11 @@ current auto-reply and addresses (its forwarding fields are always empty - they 
 
 ## Two-step etiquette
 
-Every high-impact action first returns a **preview and a one-time code** without changing anything. Show the
-preview, get an explicit yes for **that** change, then repeat the identical call with the `confirmationCode`.
-Never confirm on your own initiative, never batch approvals, and never reuse a code.
+Every high-impact action is two-step: nothing changes until the person confirms that one action. Depending on
+the client, EcpPro either asks the person directly in a **confirmation form** (accept or submit goes ahead;
+decline or cancel changes nothing) or returns a **preview and a one-time code**: show the preview, get an
+explicit yes for **that** change, then repeat the identical call with the `confirmationCode`. Either way, never
+confirm on your own initiative, never batch approvals, and never reuse a code.
 
 ## Always
 

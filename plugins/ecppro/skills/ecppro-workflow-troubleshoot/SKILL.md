@@ -1,6 +1,6 @@
 ---
 name: ecppro-workflow-troubleshoot
-description: Find out why an EcpPro workflow or scheduled action is stuck or failed, and get it moving - read the run, its steps and logs, the action items and bulk batches, then retry, skip, cancel, pause or resume with each change previewed and confirmed. Use when someone asks why an onboarding, offboarding, licence or subscription workflow failed, is stuck or waiting, what is scheduled, or to retry or cancel a queued action, for a customer managed in EcpPro.
+description: Find out why an EcpPro workflow or scheduled action is stuck or failed, and get it moving - read the run, its steps and logs, the action items and bulk batches, then retry, skip, cancel, pause or resume with each change confirmed first. Use when someone asks why an onboarding, offboarding, licence or subscription workflow failed, is stuck or waiting, what is scheduled, or to retry or cancel a queued action, for a customer managed in EcpPro.
 ---
 
 # Workflow and action-item troubleshooting with EcpPro
@@ -49,9 +49,11 @@ Then re-read `ecppro_workflows view=run` or `ecppro_workflows view=action_item` 
 
 ## Two-step etiquette
 
-Every high-impact action first returns a **preview and a one-time code** without changing anything. Show the
-preview, get an explicit yes for **that** change, then repeat the identical call with the `confirmationCode`.
-Never confirm on your own initiative, never batch approvals, and never reuse a code.
+Every high-impact action is two-step: nothing changes until the person confirms that one action. Depending on
+the client, EcpPro either asks the person directly in a **confirmation form** (accept or submit goes ahead;
+decline or cancel changes nothing) or returns a **preview and a one-time code**: show the preview, get an
+explicit yes for **that** change, then repeat the identical call with the `confirmationCode`. Either way, never
+confirm on your own initiative, never batch approvals, and never reuse a code.
 
 ## Always
 
