@@ -51,9 +51,11 @@ Then ask the user to try again and re-read `ecppro_users view=signins` to confir
 
 ## Two-step etiquette
 
-Every high-impact action first returns a **preview and a one-time code** without changing anything. Show the
-preview, get an explicit yes for **that** step, then repeat the identical call with the `confirmationCode`.
-Never confirm on your own initiative, never batch approvals, and never reuse a code.
+Every high-impact action is two-step: nothing changes until the person confirms that one action. Depending on
+the client, EcpPro either asks the person directly in a **confirmation form** (accept or submit goes ahead;
+decline or cancel changes nothing) or returns a **preview and a one-time code**: show the preview, get an
+explicit yes for **that** step, then repeat the identical call with the `confirmationCode`. Either way, never
+confirm on your own initiative, never batch approvals, and never reuse a code.
 
 ## Always
 

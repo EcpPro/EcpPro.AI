@@ -34,8 +34,8 @@ passwords, mailbox or licence changes) until the tech has confirmed their identi
 - `ecppro_servicedesk view=action_plan` suggests concrete actions for the ticket (it schedules nothing).
 - Map the need to the right workflow skill where one exists (`ecppro-onboard-user`, `ecppro-offboard-user`,
   `ecppro-mailbox-access`) and read the current state before proposing a change.
-- Present the plan and let the tech decide. Every high-impact change is previewed with a one-time code; confirm
-  only after the tech's explicit yes for that change.
+- Present the plan and let the tech decide. Every high-impact change is confirmed first - in a confirmation form,
+  or with a preview and one-time code; confirm only after the tech's explicit yes for that change.
 
 ## 4. Keep the ticket current - each update only after the tech says yes
 
@@ -48,7 +48,7 @@ changes are changes too, even though they have no preview. With `ecppro_serviced
   (`ecppro_servicedesk view=ticket_settings`, `timeEntryEnabled`). If it is off, don't offer it: suggest a
   duration and leave the time to the tech. Time goes onto the customer's invoice and can only be undone by hand
   in the PSA, so propose the minutes and the note, and log them only after the tech's explicit yes - it is also
-  two-step (preview, then confirm with the code).
+  two-step (a confirmation form, or a preview and then the code).
 
 ## Always
 

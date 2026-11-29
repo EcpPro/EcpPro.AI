@@ -29,7 +29,7 @@ and where the password link should go (the manager, or an email / mobile). **Nev
    values, the licences and groups its steps will apply, and how the password is delivered. Pass `upn` to check
    the sign-in name is free.
 3. `ecppro_workflows_change action=launch_onboarding` **without** a confirmation code - EcpPro runs a dry run and
-   returns a preview plus a one-time code. Nothing is created yet.
+   either asks the person in a confirmation form or returns a preview plus a one-time code. Nothing is created yet.
 
 If the tenant has no onboarding template, use `ecppro_users_change action=create_user` instead (same preview /
 confirm pattern; licences via `licenceSkuIds` from `ecppro_tenants view=licenses`).
@@ -39,9 +39,11 @@ tell the requester which memberships are still to come.
 
 ## 4. Confirm only on the user's say-so
 
-Show the preview as it came back (name, sign-in, manager, licences, password delivery, warnings) and ask the
-user to approve. **Only** after an explicit yes, repeat the identical call with the `confirmationCode`. If they
-want a change, call again without a code for a new preview. Codes expire after 5 minutes.
+If EcpPro asks in a confirmation form, the person approves or declines it there (accept or submit creates the
+user; decline or cancel changes nothing). Otherwise show the preview as it came back (name, sign-in, manager,
+licences, password delivery, warnings) and ask the user to approve. **Only** after an explicit yes, repeat the
+identical call with the `confirmationCode`. If they want a change, call again without a code for a new preview.
+Codes and unanswered forms expire after 5 minutes.
 
 ## 5. Follow through
 
