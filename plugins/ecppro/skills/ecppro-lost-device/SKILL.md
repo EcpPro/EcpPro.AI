@@ -49,7 +49,8 @@ Act quickly, but on the right device and the right person.
 
 ## 4. If it turns up
 
-`ecppro_devices_change action=enable` allows it again. Re-registration of MFA is done by the user.
+`ecppro_devices_change action=enable` allows it again. For a hybrid-joined device, also re-enable its computer
+account in on-premises Active Directory (EcpPro can't). Re-registration of MFA is done by the user.
 
 ## Two-step etiquette
 
