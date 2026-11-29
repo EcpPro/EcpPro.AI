@@ -1,6 +1,6 @@
 ---
 name: ecppro-workflow-troubleshoot
-description: Find out why an EcpPro workflow or scheduled action is stuck or failed, and get it moving - read the run, its steps and logs, the action items and bulk batches, then retry, skip, cancel, pause or resume with each change previewed and confirmed. Use when someone asks why an onboarding, offboarding, licence or subscription workflow failed, is stuck or waiting, what is scheduled, or to retry or cancel a queued action, for a customer managed in EcpPro.
+description: Find out why an EcpPro workflow or scheduled action is stuck or failed, and get it moving - read the run, its steps and logs, the action items and bulk batches, then retry, skip, cancel, pause or resume with each change confirmed first. Use when someone asks why an onboarding, offboarding, licence or subscription workflow failed, is stuck or waiting, what is scheduled, or to retry or cancel a queued action, for a customer managed in EcpPro.
 ---
 
 # Workflow and action-item troubleshooting with EcpPro

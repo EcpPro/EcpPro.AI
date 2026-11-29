@@ -20,7 +20,9 @@ Uses the EcpPro MCP server's tools. Before first using a view, call
 
 ## 2. Gather (reads only, for the agreed period)
 
-`entityGuid` below = the client's tenant, or its tenant group.
+`entityGuid` below = the client's tenant, or its tenant group. `ecppro_security view=secure_score`,
+`ecppro_licences view=tenant_summary` and `ecppro_policies view=tenant_compliance` take one `tenantGuid` only: for a
+tenant group, call them once per tenant in it and report each tenant separately.
 
 | Section | Views |
 |---|---|

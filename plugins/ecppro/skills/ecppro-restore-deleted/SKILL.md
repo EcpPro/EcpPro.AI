@@ -16,8 +16,9 @@ first and tell the requester the deadline.
 - `ecppro_users view=deleted` lists soft-deleted users that can still be restored. Confirm the right person (name,
   sign-in, when deleted) with the requester.
 - `ecppro_users_change action=restore` brings the user back **with their groups** (previewed and confirmed). Licences
-  and mailbox access may need re-checking afterwards: read `ecppro_users view=get` and `ecppro_users view=licenses`
-  and use the `ecppro-onboard-user` skill's licence step if one is missing.
+  and mailbox access may need re-checking afterwards: read `ecppro_users view=get` and `ecppro_users view=licenses`.
+  If a licence is missing, assign it with `ecppro_users_change action=update_licenses` and `assignSkuId` (the SKU
+  from `ecppro_tenants view=licenses`) - previewed and confirmed like every other change.
 - Not listed? The restore window has passed or the user was permanently deleted - say so; it can't be undone here.
 
 ## 2. OneDrive files

@@ -17,7 +17,9 @@ Uses the EcpPro MCP server's tools. Before first using a view or action, call
 
 - Shared: `ecppro_mailbox_change action=create_shared_mailbox` (display name, alias, address). It is created with
   sign-in blocked, as a shared mailbox should be, and needs no licence unless it grows past 50 GB, needs an archive,
-  or needs litigation hold. `ecppro_mailbox view=statistics` with `live=true` shows the size, `archiveStatus` and
+  or needs litigation hold. Some advanced features can need a licence for the mailbox too, such as Microsoft Defender
+  for Office 365, Microsoft Purview eDiscovery (Premium) and some retention features - it depends on the feature,
+  so check Microsoft's licensing guidance for the one the customer wants. `ecppro_mailbox view=statistics` with `live=true` shows the size, `archiveStatus` and
   `litigationHoldEnabled`; `ecppro_mailbox view=litigation_hold_capable` says whether it is licensed for a hold.
 - Room or equipment: `ecppro_mailbox_change action=create_room` (with room or equipment as the type).
 - Turning a leaver's mailbox into a shared one is part of offboarding - use the `ecppro-offboard-user` skill.

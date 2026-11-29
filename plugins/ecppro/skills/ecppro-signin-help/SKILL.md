@@ -1,6 +1,6 @@
 ---
 name: ecppro-signin-help
-description: Troubleshoot a user who can't sign in, using EcpPro - read their sign-ins and failure reasons, check account status, on-prem lockout, MFA registration and Conditional Access, then fix it with an unlock, password reset or MFA re-registration, each previewed and confirmed. Use when someone says a user can't log in, is locked out, forgot their password, lost their phone or MFA device, or keeps getting blocked, in a customer tenant managed in EcpPro.
+description: Troubleshoot a user who can't sign in, using EcpPro - read their sign-ins and failure reasons, check account status, on-prem lockout, MFA registration and Conditional Access, then fix it with an unlock, password reset or MFA re-registration, each confirmed first. Use when someone says a user can't log in, is locked out, forgot their password, lost their phone or MFA device, or keeps getting blocked, in a customer tenant managed in EcpPro.
 ---
 
 # Sign-in troubleshooting with EcpPro

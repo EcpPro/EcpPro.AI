@@ -1,6 +1,6 @@
 ---
 name: ecppro-group-management
-description: Manage Microsoft 365, security and distribution groups through EcpPro - find a group, check members and owners, add or remove people, create, rename or delete a group, and control whether a distribution list accepts outside mail, each change previewed and confirmed. Use when someone asks to add a user to a group or team, remove someone from a distribution list, create a group, see who is in a group, or let external senders email a list, for a customer managed in EcpPro.
+description: Manage Microsoft 365, security and distribution groups through EcpPro - find a group, check members and owners, add or remove people, create, rename or delete a group, and control whether a distribution list accepts outside mail, each change confirmed first. Use when someone asks to add a user to a group or team, remove someone from a distribution list, create a group, see who is in a group, or let external senders email a list, for a customer managed in EcpPro.
 ---
 
 # Group management with EcpPro

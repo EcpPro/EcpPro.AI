@@ -1,6 +1,6 @@
 ---
 name: ecppro-baseline-compliance
-description: Check and manage a tenant's EcpPro security baseline - which tenants are non-compliant, which settings drifted, accepted risks, Conditional Access readiness and EcpPro's permissions to scan - then re-scan, accept or revoke a risk with each change previewed and confirmed. Use when someone asks about policy or baseline compliance, configuration drift, a failing setting, accepting a risk, moving Conditional Access from report-only to enforced, or why a scan fails, for a customer managed in EcpPro.
+description: Check and manage a tenant's EcpPro security baseline - which tenants are non-compliant, which settings drifted, accepted risks, Conditional Access readiness and EcpPro's permissions to scan - then re-scan, accept or revoke a risk with each change confirmed first. Use when someone asks about policy or baseline compliance, configuration drift, a failing setting, accepting a risk, moving Conditional Access from report-only to enforced, or why a scan fails, for a customer managed in EcpPro.
 ---
 
 # Baseline compliance and drift with EcpPro

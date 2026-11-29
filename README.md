@@ -26,6 +26,10 @@ EcpPro), and these skills give it the playbook (how to do a common job well).
 The skills are guidance only. Every safety control - your EcpPro role and scope, the preview-and-confirm step on
 high-impact changes, your organisation's read-only switch - is enforced by the EcpPro MCP server, whatever a skill says.
 
+The EcpPro MCP server also serves these same skills itself, to AI clients that support Skills over MCP (Claude Code
+does). With both the plugin and the connector you may see each skill twice - `ecppro:<skill>` from the plugin and
+`<your connector name>:<skill>` from the server. They are kept identical, so either one is fine to use.
+
 ## Licence
 
 [MIT](LICENSE)

@@ -52,8 +52,9 @@ want a change, call again without a code for a new preview. Codes expire after 5
     user may already exist. Do **not** retry: first look for the user (`ecppro_users view=list search=...`) or
     the workflow run (`ecppro_workflows view=runs`), and only start again once you know nothing was created.
 - **Via a workflow, a successful launch is not a created user yet:** it only means the workflow started. The
-  account, licences and groups come from its steps - follow it with `ecppro_workflows view=run`, report each
-  failed step, and only say the user is ready once the run shows the create step completed.
+  account, licences and groups come from its steps - follow it with `ecppro_workflows view=run`. Only say the
+  user is ready once the run shows the create step and every licence and group step it lists completed (a
+  template may have none); report any step that is still pending or failed separately, by name.
 
 ## Always
 
