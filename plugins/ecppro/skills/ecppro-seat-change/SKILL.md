@@ -40,8 +40,9 @@ cost change, and any approval needed. Ask for an explicit yes.
 
 Then: `ecppro_workflows view=available type=subscription` (pick the template if there are several) ->
 `ecppro_workflows_change action=launch type=subscription` with the subscriptionId and newQuantity (plus
-`licenseChangeDate` for a decrease inside the commitment). It is two-step: show the server's preview and get a
-second, explicit yes for **that** preview before confirming.
+`licenseChangeDate` for a decrease inside the commitment). It is two-step, and needs a second, explicit yes for
+**that** launch: in a confirmation form the person sees the preview and confirms there; with a code, show the
+server's preview and get an explicit yes before confirming.
 
 ## 4. Follow through
 
@@ -52,10 +53,11 @@ second, explicit yes for **that** preview before confirming.
 ## Two-step etiquette
 
 Every high-impact action is two-step: nothing changes until the person confirms that one action. Depending on
-the client, EcpPro either asks the person directly in a **confirmation form** (accept or submit goes ahead;
-decline or cancel changes nothing) or returns a **preview and a one-time code**: show the preview, get an
-explicit yes for **that** change, then repeat the identical call with the `confirmationCode`. Either way, never
-confirm on your own initiative, never batch approvals, and never reuse a code.
+the client, EcpPro either asks the person directly in a **confirmation form** - you don't see its preview, and
+only accept or submit with its confirm box ticked goes ahead; an unticked box, decline or cancel changes nothing -
+or returns a **preview and a one-time code**: show the preview, get an explicit yes for **that** change, then
+repeat the identical call with the `confirmationCode`. Either way, report only what the action's result says
+happened, never confirm on your own initiative, never batch approvals, and never reuse a code.
 
 ## Always
 

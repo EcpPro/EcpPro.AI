@@ -48,10 +48,11 @@ EcpPro can fix it automatically or it needs a manual change.
 ## Two-step etiquette
 
 Every high-impact action is two-step: nothing changes until the person confirms that one action. Depending on
-the client, EcpPro either asks the person directly in a **confirmation form** (accept or submit goes ahead;
-decline or cancel changes nothing) or returns a **preview and a one-time code**: show the preview, get an
-explicit yes for **that** change, then repeat the identical call with the `confirmationCode`. Either way, never
-confirm on your own initiative, never batch approvals, and never reuse a code.
+the client, EcpPro either asks the person directly in a **confirmation form** - you don't see its preview, and
+only accept or submit with its confirm box ticked goes ahead; an unticked box, decline or cancel changes nothing -
+or returns a **preview and a one-time code**: show the preview, get an explicit yes for **that** change, then
+repeat the identical call with the `confirmationCode`. Either way, report only what the action's result says
+happened, never confirm on your own initiative, never batch approvals, and never reuse a code.
 
 ## Always
 
