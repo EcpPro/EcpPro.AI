@@ -39,8 +39,8 @@ tell the requester which memberships are still to come.
 
 ## 4. Confirm only on the user's say-so
 
-If EcpPro asks in a confirmation form, the person approves or declines it there (accept or submit creates the
-user; decline or cancel changes nothing). Otherwise show the preview as it came back (name, sign-in, manager,
+If EcpPro asks in a confirmation form, the person approves or declines it there (accept or submit goes ahead -
+for a workflow that starts the run, it doesn't mean the user exists yet; decline or cancel changes nothing). Otherwise show the preview as it came back (name, sign-in, manager,
 licences, password delivery, warnings) and ask the user to approve. **Only** after an explicit yes, repeat the
 identical call with the `confirmationCode`. If they want a change, call again without a code for a new preview.
 Codes and unanswered forms expire after 5 minutes.

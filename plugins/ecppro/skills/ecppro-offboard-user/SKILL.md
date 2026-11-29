@@ -37,9 +37,10 @@ Ask, in one message, what should happen (suggest the usual defaults):
 Prefer the tenant's workflow when there is one:
 - `ecppro_workflows view=available type=offboarding` with the tenant and the leaver's user GUID ->
   `ecppro_workflows_change action=launch type=offboarding` with the same tenant, user and template;
-  `scheduledFor` for a future date. Launch is two-step: show the requester the template and the steps its preview
-  lists, and confirm (in the confirmation form, or with the code) only after their yes - if the steps aren't what
-  was agreed, don't launch.
+  `scheduledFor` for a future date. Launch is two-step: show the requester the template and its steps
+  (`ecppro_workflows view=template` lists them; a confirmation form shows the person the preview itself, which
+  you don't see), and confirm (in the form, or with the code) only after their yes - if the steps aren't what was
+  agreed, don't launch.
 
 Otherwise, the individual steps (each is two-step - see below):
 - Sign-in blocked **now**: `ecppro_users_change action=disable`, then `action=revoke_sessions`. These act
