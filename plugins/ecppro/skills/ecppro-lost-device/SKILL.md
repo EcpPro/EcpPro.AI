@@ -29,10 +29,10 @@ Act quickly, but on the right device and the right person.
    password was saved on the device or anyone else may know it - if so, reset it (step 4).
 2. `ecppro_users_change action=revoke_sessions` - revokes the user's Entra refresh tokens and sign-in session
    cookies, so the lost device can't renew its sign-in. It doesn't end an app's own session or cookie directly -
-   where an app keeps its own sign-in, sign the user out there too. It does not stop a fresh sign-in with the password (see step 1). An
-   access token the device already holds stays valid until it expires
-   (by default 60-90 minutes, longer for some Microsoft 365 apps in tenants without Conditional Access; Continuous
-   Access Evaluation can cut eligible tokens off sooner).
+   where an app keeps its own sign-in, sign the user out there too. It does not stop a fresh sign-in with the
+   password (see step 1). An access token the device already holds stays valid until it expires (by default 60-90
+   minutes, longer for some Microsoft 365 apps in tenants without Conditional Access; Continuous Access Evaluation
+   can cut eligible tokens off sooner).
 3. If the lost device was their phone: `ecppro_users_change action=require_mfa_reregistration` - removes their MFA
    methods so the lost phone can't approve sign-ins; they register a new phone at next sign-in (password unchanged).
 4. If the password may have been saved on the device, or someone else may know it: `ecppro_users_change

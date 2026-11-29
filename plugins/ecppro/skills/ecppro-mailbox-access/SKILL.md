@@ -1,6 +1,6 @@
 ---
 name: ecppro-mailbox-access
-description: Grant, change or remove access to a mailbox or calendar in EcpPro - mailbox delegates (Full Access, Send As, Send on Behalf), calendar permissions, and email forwarding - with the current state checked first and every change confirmed first. Use when someone asks for access to another person's or a shared mailbox, calendar sharing, or mail forwarding in a tenant managed in EcpPro.
+description: Grant, change or remove access to a mailbox or calendar in EcpPro - mailbox delegates (Full Access, Send As, Send on Behalf), calendar permissions, and email forwarding - checking the current state first and confirming every change. Use when someone asks for access to another person's or a shared mailbox, calendar sharing, or mail forwarding in a tenant managed in EcpPro.
 ---
 
 # Mailbox and calendar access with EcpPro
