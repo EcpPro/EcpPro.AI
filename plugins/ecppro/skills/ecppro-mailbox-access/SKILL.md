@@ -46,10 +46,11 @@ replacing is intended.
 
 Every action above except `cancel_email_forward` is two-step (marked ⚠ in `ecppro_mailbox_change`): the first
 call (no `confirmationCode`) changes nothing. Depending on the client, EcpPro then asks the person in a confirmation
-form (only accept or submit with its confirm box ticked goes ahead; an unticked box, decline or cancel changes
-nothing), or returns a preview plus a one-time code: show the preview, and only after an explicit yes repeat the
-identical call with the code. Either way, report what the action's result says happened. A refusal (for example a self-grant, an unknown calendar role, a user outside your scope) comes
-back with its reason - tell the user.
+form (you don't see its preview; only accept or submit with its confirm box ticked goes ahead, and an unticked box,
+decline or cancel changes nothing), or returns a preview plus a one-time code: show the preview, and only after an
+explicit yes repeat the identical call with the code. Either way, report what the action's result says happened.
+A refusal (for example a self-grant, an unknown calendar role, a user outside your scope) comes back with its
+reason - tell the user.
 
 `cancel_email_forward` is one step - no preview and no code: describe what it does, get the requester's explicit
 yes, then call it once.
