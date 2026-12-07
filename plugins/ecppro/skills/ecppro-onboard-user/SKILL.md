@@ -39,7 +39,7 @@ tell the requester which memberships are still to come.
 
 ## 4. Confirm only on the user's say-so
 
-If EcpPro asks in a confirmation form, the person approves or declines it there. Only accept or submit with its
+If EcpPro asks in a confirmation form, the person approves or declines it there; you don't see its preview. Only accept or submit with its
 confirm box ticked goes ahead; an unticked box, decline or cancel changes nothing. Report only what the action's result says happened.
 For a workflow, going ahead starts the run - it doesn't mean the user exists yet (see Follow through).
 

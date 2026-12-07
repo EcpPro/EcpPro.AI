@@ -71,11 +71,15 @@ Re-enable with `ecppro_users_change action=enable` only when the requester says 
 ## Two-step etiquette
 
 Every high-impact action is two-step: nothing changes until the person confirms that one action. Depending on
-the client, EcpPro either asks the person directly in a **confirmation form** - you don't see its preview, and
-only accept or submit with its confirm box ticked goes ahead; an unticked box, decline or cancel changes nothing -
-or returns a **preview and a one-time code**: show the preview, get an explicit yes for **that** step, then
-repeat the identical call with the `confirmationCode`. Either way, report only what the action's result says
-happened, never confirm on your own initiative, never batch approvals, and never reuse a code - even under time pressure.
+the client, EcpPro does one of two things:
+
+- It asks the person directly in a **confirmation form**. You don't see its preview. Only accept or submit with
+  its confirm box ticked goes ahead; an unticked box, decline or cancel changes nothing.
+- It returns a **preview and a one-time code**. Show the preview, get an explicit yes for **that** step, then
+  repeat the identical call with the `confirmationCode`.
+
+Either way, report only what the action's result says happened, never confirm on your own initiative, never
+batch approvals, and never reuse a code - even under time pressure.
 
 ## Always
 
