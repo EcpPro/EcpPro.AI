@@ -49,8 +49,7 @@ Suggested order (the requester can drop any):
 4. `ecppro_users_change action=require_mfa_reregistration` - removes every removable MFA method, so an
    attacker's method goes too. The user must register again at next sign-in.
 5. `ecppro_mailbox_change action=remove_delegate` for unexpected delegates.
-6. `ecppro_mailbox_change action=cancel_email_forward` if forwarding may have been set (one step, no preview -
-   still ask first).
+6. `ecppro_mailbox_change action=cancel_email_forward` if forwarding may have been set.
 
 Re-enable with `ecppro_users_change action=enable` only when the requester says so.
 
