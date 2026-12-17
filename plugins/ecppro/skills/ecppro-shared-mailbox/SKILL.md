@@ -22,6 +22,8 @@ Uses the EcpPro MCP server's tools. Before first using a view or action, call
   so check Microsoft's licensing guidance for the one the customer wants. `ecppro_mailbox view=statistics` with `live=true` shows the size, `archiveStatus` and
   `litigationHoldEnabled`; `ecppro_mailbox view=litigation_hold_capable` says whether it is licensed for a hold.
 - Room or equipment: `ecppro_mailbox_change action=create_room` (with room or equipment as the type).
+- Both creates are two-step: the preview lists the name, alias and address exactly as they will be written. Check
+  them against what the requester asked for (spelling, domain) before confirming - a wrong address is hard to undo.
 - Turning a leaver's mailbox into a shared one is part of offboarding - use the `ecppro-offboard-user` skill.
 
 ## 3. Set it up

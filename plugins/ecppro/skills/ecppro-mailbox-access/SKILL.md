@@ -21,7 +21,7 @@ Uses the EcpPro MCP server's tools. Before first using a view or action, call
 | Send on the owner's behalf | `add_delegate` | `sendOnBehalf=true` |
 | See or edit the calendar | `add_calendar_permission` | `role`: FreeBusyRead, LimitedRead, Read, Write, DelegateWithoutPrivateEventAccess, DelegateWithPrivateEventAccess |
 | Get a copy of new mail | `set_email_forward` | `forwardToUserGuid`, `keepCopy` |
-| Stop forwarding | `cancel_email_forward` | none (one step, no preview - get the requester's yes first) |
+| Stop forwarding | `cancel_email_forward` | none |
 
 Full Access lets the delegate read, change and **delete** anything in the mailbox - say so if they only need to read.
 
@@ -52,8 +52,8 @@ explicit yes repeat the identical call with the code. Either way, report what th
 A refusal (for example a self-grant, an unknown calendar role, a user outside your scope) comes back with its
 reason - tell the user.
 
-`cancel_email_forward` is one step - no preview and no code: describe what it does, get the requester's explicit
-yes, then call it once.
+`cancel_email_forward` is two-step like the others: its preview names the mailbox; it can't show where the
+current forward goes.
 
 ## 4. Follow through
 
