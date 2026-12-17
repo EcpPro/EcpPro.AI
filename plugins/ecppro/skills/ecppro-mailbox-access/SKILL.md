@@ -44,7 +44,7 @@ replacing is intended.
 
 ## 3. Preview, then confirm on the user's say-so
 
-Every action above except `cancel_email_forward` is two-step (marked ⚠ in `ecppro_mailbox_change`): the first
+Every action above is two-step (marked ⚠ in `ecppro_mailbox_change`): the first
 call (no `confirmationCode`) changes nothing. Depending on the client, EcpPro then asks the person in a confirmation
 form (you don't see its preview; only accept or submit with its confirm box ticked goes ahead, and an unticked box,
 decline or cancel changes nothing), or returns a preview plus a one-time code: show the preview, and only after an
